@@ -23,10 +23,12 @@ in
     ../../modules/system/bluetooth.nix
     ../../modules/system/gc.nix
     ../../modules/system/networking.nix
-    ../../modules/system/nextcloud.nix
-    ../../modules/system/reverse.nix
     ../../modules/system/sops.nix
-    ../../modules/system/ssh.nix
+
+    ../../modules/system/servers/homepage.nix
+    ../../modules/system/servers/nextcloud.nix
+    ../../modules/system/servers/reverse.nix
+    ../../modules/system/servers/ssh.nix
   ];
 
   home-manager.users.redgl0w = {

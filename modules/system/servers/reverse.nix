@@ -1,7 +1,7 @@
 {pkgs, config, ...}:
 {
   sops.secrets.ovh = {
-      sopsFile = ../../hosts/tiramisu/ovh.env;
+      sopsFile = ../../../hosts/tiramisu/ovh.env;
       format = "dotenv";
 
       owner = "root";

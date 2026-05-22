@@ -10,14 +10,16 @@
     ../../modules/system/gnome.nix
     ../../modules/system/keyd.nix
     ../../modules/system/local.nix
-    ../../modules/system/ly.nix
-    ../../modules/system/niri.nix
     ../../modules/system/nix-ld.nix
     ../../modules/system/networking.nix
     ../../modules/system/printscan.nix
     ../../modules/system/sops.nix
-    ../../modules/system/sound.nix
-    ../../modules/system/stylix.nix
+    
+    ../../modules/system/desktop/gnome.nix
+    ../../modules/system/desktop/ly.nix
+    ../../modules/system/desktop/niri.nix
+    ../../modules/system/desktop/sound.nix
+    ../../modules/system/desktop/stylix.nix
   ];
 
   home-manager.users.redgl0w = {

@@ -4,9 +4,10 @@
     owner = "root";
     mode = "0400";
   };
+
   services.nextcloud = {
     enable = true;
-    hostName = "localhost";
+    hostName = "nextcloud.le-fournis.fr";
     config.adminpassFile = config.sops.secrets."nextcloud/root-password".path;
     config.dbtype = "sqlite";
 
@@ -19,6 +20,9 @@
     extraAppsEnable = true;
 
     home = "/nextcloud";
+
+    https = true;
+    config.overwriteProtocol = "https";
   };
 
   services.nginx.virtualHosts."${config.services.nextcloud.hostName}".listen = [ { addr = "127.0.0.1"; port = 8080; } ];
