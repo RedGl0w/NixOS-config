@@ -26,9 +26,14 @@ in
     ../../modules/system/sops.nix
 
     ../../modules/system/servers/homepage.nix
+    ../../modules/system/servers/home-assistant.nix
+    ../../modules/system/servers/jellyfin.nix
     ../../modules/system/servers/nextcloud.nix
+    ../../modules/system/servers/qui.nix
     ../../modules/system/servers/reverse.nix
+    ../../modules/system/servers/samba.nix
     ../../modules/system/servers/ssh.nix
+    ../../modules/system/servers/vaultwarden.nix
   ];
 
   home-manager.users.redgl0w = {
