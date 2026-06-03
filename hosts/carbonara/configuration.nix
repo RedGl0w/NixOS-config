@@ -7,7 +7,6 @@
     ../../modules/system/bootloader.nix
     ../../modules/system/bluetooth.nix
     ../../modules/system/gc.nix
-    ../../modules/system/gnome.nix
     ../../modules/system/keyd.nix
     ../../modules/system/local.nix
     ../../modules/system/nix-ld.nix
@@ -27,6 +26,7 @@
       inputs.noctalia.homeModules.default
       ../../modules/home/base.nix
       ../../modules/home/c.nix
+      ../../modules/home/calculators.nix
       ../../modules/home/communication.nix
       ../../modules/home/editor.nix
       ../../modules/home/firefox.nix
