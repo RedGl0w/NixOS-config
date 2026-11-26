@@ -46,9 +46,9 @@
           "XF86AudioRaiseVolume".action = sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+";
           "XF86AudioLowerVolume".action = sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-";
           "XF86AudioMute".action = sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle";
-          "XF86AudioPlay".action = sh "playerctl" "play-pause";
-          "XF86AudioPrev".action = sh "playerctl" "previous";
-          "XF86AudioNext".action = sh "playerctl" "next";
+          "XF86AudioPlay".action = sh "playerctl play-pause";
+          "XF86AudioPrev".action = sh "playerctl previous";
+          "XF86AudioNext".action = sh "playerctl next";
 
           # Other
           "Mod+E".action = spawn "noctalia-shell" "ipc" "call" "launcher" "emoji";
@@ -124,5 +124,7 @@
     xwayland-satellite
     kitty
     brightnessctl
+    playerctl
+    wdisplays
   ];
 }

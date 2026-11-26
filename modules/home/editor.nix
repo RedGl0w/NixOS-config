@@ -14,6 +14,7 @@
         zhwu95.riscv # ASM RISC-V
         ms-vscode.makefile-tools # Makefile
         myriad-dreamin.tinymist # Typst
+	rocq-prover.vsrocq # Rocq
 
         # Theme
         # No monokai yet on nix :'( (we could add it with extensionsFromVscodeMarketplace)
